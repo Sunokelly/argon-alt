@@ -1,53 +1,70 @@
 # Argon Alt — a two-variant osu!lazer skin
 
-An Argon-inspired layout with a different arrangement: the health bar, song
-progress and aim error meter share one centred axis at the top, the accuracy and
-PP counters sit on that same axis either side, and the key counter is moved out
-of the corner into a short set of beams.
+An Argon-inspired layout rearranged around one centre axis: the health bar, the
+song progress and the aim error meter share the top of the screen, the accuracy
+and PP counters sit on that same axis on either side, and the key counter is
+pulled out of the corner into a short set of beams.
 
-Two variants ship together, they differ in exactly one place: **the inner ring
-on hit circles**.
+Two variants ship together. They are the same skin in two layouts, and they are
+aimed at two different play styles:
 
-| file | what it is |
-| --- | --- |
-| `Argon-Alt-flow-v1.0.osk` | no inner ring — cleaner circles, thinner follow points, no score bar |
-| `Argon-Alt-aim-v1.0.osk` | inner ring on circles, thicker follow points, score bar panel included |
+| file | what it is | made for |
+| --- | --- | --- |
+| `Argon-Alt-aim-v1.0.osk` | circles with an inner ring, thicker follow points, score bar panel | **HR / aim** — bigger, denser circles, easier to read at speed |
+| `Argon-Alt-flow-v1.0.osk` | no inner ring, thinner follow points, no score bar | **read / HD** — cleaner, quieter playfield |
 
-Both are named **Argon Alt** in-game (that is intentional — they are one skin in
-two layouts). Version 1.0.
+Both are named **Argon Alt** in-game (intentional — one skin, two layouts).
+Version 1.0.
+
+## Highlights
+
+**A seven-segment style font, drawn to look like Argon.**
+Every number you see during play — score, combo, accuracy, the spinner's RPM —
+is built from the classic 32-segment rounded frame, then given the Argon look:
+a thin lit outline, a dimmed ghost frame inside it, and a soft blue glow that
+only shows where it should. Because it is generated from geometry rather than
+hand-drawn pixels, it stays crisp at any size and the @2x versions line up
+exactly with the 1x ones.
+
+**The aim error meter fused with the song progress.**
+The error meter and the progress bar are laid out as one instrument at the top
+of the screen instead of living in two corners. The progress bar runs through
+the centre, the error meter sits directly under it on the same axis, and they
+read as a single gauge: where you are in the song, and how far off your aim is,
+without moving your eyes. As far as we can tell nobody has put these two
+together before — the aim error meter only appeared in lazer, long after the
+skin format was designed, so no stable-era skin could have done it.
 
 ## Install
 
 1. Download the `.osk` you want.
-2. Drag it onto the osu!lazer window, or drop it into `~/.local/share/osu` /
-   `%APPDATA%\osu\` and let lazer import it.
+2. Drag it onto the osu!lazer window, or drop it into `%APPDATA%\osu\`
+   (`~/.local/share/osu` on Linux/macOS) and let lazer import it.
 3. Pick **Argon Alt** in Settings → Skin.
 
-Both packages also contain an `extra/` folder with the files that make the two
+Both packages contain an `extra/` folder with the files that make the two
 variants different. osu! does not read subfolders, so nothing in `extra/` is
 active — it is there so you can copy a cursor, a follow point set or a sound out
-of the other variant and drop it into the skin root if you want to mix.
+of the other variant into the skin root if you want to mix them.
 
-## What changed from vanilla Argon-style layouts
+## What changed from a plain Argon-style layout
 
 - hit circles: 32-segment geometry with a dim "ghost" inner frame
 - slider ball and follow circle rebuilt with a soft inner fade
-- approach circle is a single crisp white ring, no outer glow
+- approach circle is one crisp white ring, no outer glow
 - hit judgements recoloured (light blue 100, warm yellow 50, pink miss) with the
   glow dialled back
-- follow points: 61-frame animation, kept at one cycle per ~1 s
+- follow points: 61-frame animation, one cycle per ~1 s
 - reverse arrow redrawn (arc + chevron with a blue inner glow)
-- all spinner elements recoloured to #7ED7FD, CLEAR redrawn in Bahnschrift Light
-- HUD layout rebuilt (`MainHUDComponents.json`), both variants
+- every spinner element recoloured to `#7ED7FD`, CLEAR redrawn in Bahnschrift Light
+- HUD layout rebuilt from scratch (`MainHUDComponents.json`), both variants
 
-## Credits / assets
+## Credits
 
-Layout, digits, spinner art, cursors, follow points, slider ball, reverse arrow,
-approach circle, hit judgements and the HUD json are original work for this skin.
-
-The packages still contain a few sound files and a couple of interface images
-inherited from earlier skins; those are listed in `CREDITS.md`. If you are the
-author of one of them and want it removed or credited differently, open an issue.
+Artwork, digits, HUD json, cursors, follow points, slider ball, reverse arrow,
+approach circle, judgement colours and the spinner art were made for this skin.
+A handful of sound files and invisible 1x1 placeholder images are inherited from
+earlier skins — see [CREDITS.md](CREDITS.md) for the exact list.
 
 ## Preview
 
@@ -58,12 +75,24 @@ under both variants, wiped together so the skin changes mid-song.
 
 # 中文说明
 
-两个版本一起发布，唯一差别是**打击圈有没有内环**：
+两个版本一起发布，同一套皮肤两种版式，面向两种打法：
 
-- `Argon-Alt-flow-v1.0.osk`：无内环，跟随点更细，不带 score bar
-- `Argon-Alt-aim-v1.0.osk`：带内环，跟随点更粗，带 score bar 面板
+- `Argon-Alt-aim-v1.0.osk`：带内环、跟随点更粗、带 score bar 面板 —— **偏 HR / aim**
+- `Argon-Alt-flow-v1.0.osk`：无内环、跟随点更细、不带 score bar —— **偏 read / HD**
 
-安装：把 `.osk` 拖进 osu!lazer 窗口导入，然后在 设置 → 皮肤 里选 **Argon Alt**。
+## 两个主要亮点
 
-包内的 `extra/` 是两版不同的那部分文件，osu 不读子目录，所以它不会生效；想把
-另一版的光标、跟随点或音效混进来，把对应文件复制到皮肤根目录即可。
+**七段数码管样式的 Argon 风格字体。** 谱面里所有数字（分数、连击、准确率、转盘
+RPM）都是 32 段圆角框画出来的，外面一圈细亮边，里面一层压暗的幽灵框，再加一层只在
+该亮的地方亮的淡蓝光。它是几何生成的，不是手画像素，所以在任何尺寸都是清的，@2x
+和 1x 也能完全对齐。
+
+**和歌曲进度融合在一起的 aim error meter。** 误差条和进度条被排成一件仪器放在屏幕
+正上方，而不是各占一个角：进度条走中间，误差条在同一轴线上压在它下面，一眼能看到
+「歌走到哪」和「aim 偏多少」。按我们查到的资料，aim error meter 是 lazer 后期才加
+的 HUD 组件，稳定版皮肤体系里没有它，所以老皮肤不可能这么做过。
+
+安装：把 `.osk` 拖进 osu!lazer 导入，然后在 设置 → 皮肤 里选 **Argon Alt**。
+
+包内 `extra/` 是两版不同的那部分文件，osu 不读子目录，所以不会生效；想把另一版的
+光标、跟随点或音效混进来，把对应文件复制到皮肤根目录即可。
