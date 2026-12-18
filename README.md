@@ -10,11 +10,21 @@ aimed at two different play styles:
 
 | file | what it is | made for |
 | --- | --- | --- |
-| `Argon-Alt-aim-v1.0.osk` | circles with an inner ring, thicker follow points, score bar panel | **HR / aim** — bigger, denser circles, easier to read at speed |
-| `Argon-Alt-flow-v1.0.osk` | no inner ring, thinner follow points, no score bar | **read / HD** — cleaner, quieter playfield |
+| `Argon-Alt-aim-v2.0.osk` | circles with an inner ring, thicker follow points, score bar panel | **HR / aim** — bigger, denser circles, easier to read at speed |
+| `Argon-Alt-flow-v2.0.osk` | no inner ring, thinner follow points, no score bar | **read / HD** — cleaner, quieter playfield |
 
-Both are named **Argon Alt** in-game (intentional — one skin, two layouts).
-Version 1.0.
+Both belong to the **Argon Alt** skin family — one design, two layouts.
+Version 2.0. The earlier v1.0 packages are kept in the repository.
+
+## Screenshots
+
+All four are 1920×1080 stills from the v2.0 recordings.
+
+| Song select | Spinner |
+| --- | --- |
+| ![Song select screen](screenshots/song-select.png) | ![Spinner with the curved meter](screenshots/spinner.png) |
+| **aim** gameplay | **flow** gameplay |
+| ![Aim variant gameplay](screenshots/aim.png) | ![Flow variant gameplay](screenshots/flow.png) |
 
 ## Highlights
 
@@ -40,12 +50,14 @@ skin format was designed, so no stable-era skin could have done it.
 1. Download the `.osk` you want.
 2. Drag it onto the osu!lazer window, or drop it into `%APPDATA%\osu\`
    (`~/.local/share/osu` on Linux/macOS) and let lazer import it.
-3. Pick **Argon Alt** in Settings → Skin.
+3. Pick the variant you imported in Settings → Skin.
 
-Both packages contain an `extra/` folder with the files that make the two
-variants different. osu! does not read subfolders, so nothing in `extra/` is
-active — it is there so you can copy a cursor, a follow point set or a sound out
-of the other variant into the skin root if you want to mix them.
+Both packages contain an `extra/` folder used as a variant library. It is
+organised by type and version (`followpoint-v1` … `followpoint-v4`, cursor and
+hit-circle sets for both variants, and old spinner designs including the energy
+slot and ticked versions). osu! does not read subfolders, so nothing in `extra/`
+is active — copy files from a folder into the skin root to try that version.
+See `extra/README.txt` inside either package for the full list.
 
 ## What changed from a plain Argon-style layout
 
@@ -68,8 +80,8 @@ earlier skins — see [CREDITS.md](CREDITS.md) for the exact list.
 
 ## Preview
 
-A 1080p60 demo is attached to the latest release: eight takes of the same replay
-under both variants, wiped together so the skin changes mid-song.
+A 1080p60 demo is attached to the v1.0 release: eight takes of the same replay
+under both early variants, wiped together so the skin changes mid-song.
 
 ---
 
@@ -77,8 +89,11 @@ under both variants, wiped together so the skin changes mid-song.
 
 两个版本一起发布，同一套皮肤两种版式，面向两种打法：
 
-- `Argon-Alt-aim-v1.0.osk`：带内环、跟随点更粗、带 score bar 面板 —— **偏 HR / aim**
-- `Argon-Alt-flow-v1.0.osk`：无内环、跟随点更细、不带 score bar —— **偏 read / HD**
+- `Argon-Alt-aim-v2.0.osk`：带内环、跟随点更粗、带 score bar 面板 —— **偏 HR / aim**
+- `Argon-Alt-flow-v2.0.osk`：无内环、跟随点更细、不带 score bar —— **偏 read / HD**
+
+版本 2.0；旧的 v1.0 包也还留在仓库里。四张 1920×1080 预览图都在 `screenshots/`
+里：选歌页、aim、flow 和 spinner，截自 v2.0 的 1080p60 录像。
 
 ## 两个主要亮点
 
@@ -92,7 +107,9 @@ RPM）都是 32 段圆角框画出来的，外面一圈细亮边，里面一层�
 「歌走到哪」和「aim 偏多少」。按我们查到的资料，aim error meter 是 lazer 后期才加
 的 HUD 组件，稳定版皮肤体系里没有它，所以老皮肤不可能这么做过。
 
-安装：把 `.osk` 拖进 osu!lazer 导入，然后在 设置 → 皮肤 里选 **Argon Alt**。
+安装：把 `.osk` 拖进 osu!lazer 导入，然后在 设置 → 皮肤 里选刚导入的那一版。
 
-包内 `extra/` 是两版不同的那部分文件，osu 不读子目录，所以不会生效；想把另一版的
-光标、跟随点或音效混进来，把对应文件复制到皮肤根目录即可。
+包内 `extra/` 是素材库，按种类和版本分了文件夹（`followpoint-v1`～`v4`、两版的
+光标和判定圈、以及旧版能量槽和带刻度的 spinner 等）。osu 不读子目录，所以不会
+生效；想试哪一版，把对应文件夹里的同名文件复制回皮肤根目录就行，完整清单见包内
+`extra/README.txt`。
