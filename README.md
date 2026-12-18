@@ -71,13 +71,6 @@ See `extra/README.txt` inside either package for the full list.
 - every spinner element recoloured to `#7ED7FD`, CLEAR redrawn in Bahnschrift Light
 - HUD layout rebuilt from scratch (`MainHUDComponents.json`), both variants
 
-## Credits
-
-Artwork, digits, HUD json, cursors, follow points, slider ball, reverse arrow,
-approach circle, judgement colours and the spinner art were made for this skin.
-A handful of sound files and invisible 1x1 placeholder images are inherited from
-earlier skins — see [CREDITS.md](CREDITS.md) for the exact list.
-
 ## Preview
 
 A 1080p60 demo is attached to the v1.0 release: eight takes of the same replay
